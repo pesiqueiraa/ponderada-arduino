@@ -14,7 +14,7 @@
 <img title="Led Interno" src="assets\tinkercad.png" style="width: 70%;">
 </div>
 
-&ensp; Link para execução do TinkerCad <a name="TinkerCad" href="https://www.tinkercad.com/things/j4W7TH2jouV/editel?returnTo=%2Fdashboard&sharecode=IMRNSsydgrPT9QHIlDAx3wlgIo-WY8tc1X14-3l_bJY">
+&ensp; Link para execução do TinkerCad <a href="https://www.tinkercad.com/things/j4W7TH2jouV/editel?returnTo=%2Fdashboard&sharecode=IMRNSsydgrPT9QHIlDAx3wlgIo-WY8tc1X14-3l_bJY">Link</a>
 
 ## Código da execução da ponderada
 ```C
